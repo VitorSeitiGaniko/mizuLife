@@ -1,3 +1,11 @@
+import {
+  IconCheck,
+  IconEnergy,
+  IconFamily,
+  IconHerb,
+  IconRocket,
+  IconWater,
+} from '../../../../assets/icons';
 import { Image_benefit } from '../../../../assets/image';
 
 function Benefit() {
@@ -18,9 +26,26 @@ function Benefit() {
 
         <section>
           <div className="flex flex-col justify-center">
-            <p>Menos cansaço ao longo do dia</p>
+            <p className="flex items-start gap-2">
+              <img src={IconHerb} alt="Check Icon" />
+              <span className="font-bold">
+                Hidratação que você sente na pele e na energia
+              </span>
+            </p>
+            <p className="ml-1">
+              Você bebe e o corpo absorve rápido — a sensação de “leveza” é
+              imediata.
+            </p>
+          </div>
+        </section>
 
-            <p>
+        <section>
+          <div className="flex flex-col justify-center">
+            <p className="flex items-start gap-2">
+              <img src={IconEnergy} alt="Check Icon" />
+              <span className="font-bold">Menos cansaço ao longo do dia</span>
+            </p>
+            <p className="ml-1">
               Com hidrogênio molecular ajudando o corpo a combater estresse
               oxidativo.
             </p>
@@ -29,9 +54,13 @@ function Benefit() {
 
         <section>
           <div className="flex flex-col justify-center">
-            <p>Alimentação saudável e livre de impurezas</p>
-
-            <p>
+            <p className="flex items-start gap-2">
+              <img src={IconWater} alt="Check Icon" />
+              <span className="font-bold">
+                Alimentação saudável e livre de impurezas
+              </span>
+            </p>
+            <p className="ml-1">
               Seus alimentos ficam mais saborosos, como se fossem mais frescos
               além de retirar agrotóxicos
             </p>
@@ -40,9 +69,11 @@ function Benefit() {
 
         <section>
           <div className="flex flex-col justify-center">
-            <p>Família toda se beneficia</p>
-
-            <p>
+            <p className="flex items-start gap-2">
+              <img src={IconFamily} alt="Check Icon" />
+              <span className="font-bold">Família toda se beneficia</span>
+            </p>
+            <p className="ml-1">
               Crianças amam o sabor e pedem mais. Quem bebe nunca quer outra.
               (Sim, é real.)
             </p>
@@ -51,9 +82,15 @@ function Benefit() {
 
         <section>
           <div className="flex flex-col justify-center">
-            <p>Melhor performance física e mental</p>
-
-            <p>Hidratação celular é combustível de alta performance.</p>
+            <p className="flex items-start gap-2">
+              <img src={IconRocket} alt="Check Icon" />
+              <span className="font-bold">
+                Melhor performance física e mental
+              </span>
+            </p>
+            <p className="ml-1">
+              Hidratação celular é combustível de alta performance.
+            </p>
           </div>
         </section>
 
@@ -78,33 +115,64 @@ function Benefit() {
 
           <section className="flex flex-col gap-6">
             <div>
-              <p>Menos cansaço ao longo do dia</p>
-              <p>
+              <p className="flex items-start gap-2">
+                <img src={IconHerb} alt="Check Icon" />
+                <span className="font-bold">
+                  Hidratação que você sente na pele e na energia
+                </span>
+              </p>
+              <p className="ml-1">
+                Você bebe e o corpo absorve rápido — a sensação de “leveza” é
+                imediata.
+              </p>
+            </div>
+
+            <div>
+              <p className="flex items-start gap-2">
+                <img src={IconEnergy} alt="Check Icon" />
+                <span className="font-bold">Menos cansaço ao longo do dia</span>
+              </p>
+              <p className="ml-1">
                 Com hidrogênio molecular ajudando o corpo a combater estresse
                 oxidativo.
               </p>
             </div>
 
             <div>
-              <p>Alimentação saudável e livre de impurezas</p>
-              <p>
+              <p className="flex items-start gap-2">
+                <img src={IconWater} alt="Check Icon" />
+                <span className="font-bold">
+                  Alimentação saudável e livre de impurezas
+                </span>
+              </p>
+              <p className="ml-1">
                 Seus alimentos ficam mais saborosos, como se fossem mais frescos
                 além de retirar agrotóxicos
               </p>
             </div>
 
             <div>
-              <p>Família toda se beneficia</p>
-              <p>
+              <p className="flex items-start gap-2">
+                <img src={IconFamily} alt="Check Icon" />
+                <span className="font-bold">Família toda se beneficia</span>
+              </p>
+              <p className="ml-1">
                 Crianças amam o sabor e pedem mais. Quem bebe nunca quer outra.
                 (Sim, é real.)
               </p>
             </div>
 
             <div>
-              <p>Melhor performance física e mental</p>
+              <p className="flex items-start gap-2">
+                <img src={IconRocket} alt="Check Icon" />
+                <span className="font-bold">
+                  Melhor performance física e mental
+                </span>
+              </p>
 
-              <p>Hidratação celular é combustível de alta performance.</p>
+              <p className="ml-1">
+                Hidratação celular é combustível de alta performance.
+              </p>
             </div>
           </section>
         </div>

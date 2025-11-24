@@ -18,19 +18,38 @@ function Process() {
 
         <section>
           <div className="flex flex-col justify-center ">
-            <ul className="">
+            <ul className="space-y-2 mt-2">
               <ol>
-                Filtragem avançada: remove cloro, impurezas e metais pesados.
+                <p className="*:mr-1">
+                  <span className="font-bold">1. Filtragem avançada:</span>
+                  <span>remove cloro, impurezas e metais pesados.</span>
+                </p>
               </ol>
               <ol>
-                Eletrólise em placas de titânio banhadas a platina: processo
-                utilizado no Japão desde os anos 70.
+                <p className="*:mr-1">
+                  <span className="font-bold">
+                    2. Eletrólise em placas de titânio banhadas a platina:
+                  </span>
+                  <span>processo utilizado no Japão desde os anos 70.</span>
+                </p>
               </ol>
               <ol>
-                Água gerada mede pH e ORP: produzindo tipos diferentes para
-                beber, cozinhar e até limpeza.
+                <p className="*:mr-1">
+                  <span className="font-bold">
+                    3. Água gerada mede pH e ORP:
+                  </span>
+                  <span>
+                    produzindo tipos diferentes para beber, cozinhar e até
+                    limpeza.
+                  </span>
+                </p>
               </ol>
-              <ol>Pronto. Você nunca mais compra galões.</ol>
+              <ol>
+                <p className="*:mr-1">
+                  <span className="font-bold">4. Pronto.</span>
+                  <span>Você nunca mais compra galões.</span>
+                </p>
+              </ol>
             </ul>
           </div>
         </section>
@@ -58,19 +77,38 @@ function Process() {
 
           <section className="flex flex-col gap-6">
             <div>
-              <ul className="">
+              <ul className="space-y-4 mt-4">
                 <ol>
-                  Filtragem avançada: remove cloro, impurezas e metais pesados.
+                  <p className="*:mr-1">
+                    <span className="font-bold">1. Filtragem avançada:</span>
+                    <span>remove cloro, impurezas e metais pesados.</span>
+                  </p>
                 </ol>
                 <ol>
-                  Eletrólise em placas de titânio banhadas a platina: processo
-                  utilizado no Japão desde os anos 70.
+                  <p className="*:mr-1">
+                    <span className="font-bold">
+                      2. Eletrólise em placas de titânio banhadas a platina:
+                    </span>
+                    <span>processo utilizado no Japão desde os anos 70.</span>
+                  </p>
                 </ol>
                 <ol>
-                  Água gerada mede pH e ORP: produzindo tipos diferentes para
-                  beber, cozinhar e até limpeza.
+                  <p className="*:mr-1">
+                    <span className="font-bold">
+                      3. Água gerada mede pH e ORP:
+                    </span>
+                    <span>
+                      produzindo tipos diferentes para beber, cozinhar e até
+                      limpeza.
+                    </span>
+                  </p>
                 </ol>
-                <ol>Pronto. Você nunca mais compra galões.</ol>
+                <ol>
+                  <p className="*:mr-1">
+                    <span className="font-bold">4. Pronto.</span>
+                    <span>Você nunca mais compra galões.</span>
+                  </p>
+                </ol>
               </ul>
             </div>
 
