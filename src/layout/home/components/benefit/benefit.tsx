@@ -21,7 +21,11 @@ function Benefit() {
         </section>
 
         <section>
-          <img src={Image_benefit} alt="Água Eletrólise" />
+          <img
+            src={Image_benefit}
+            alt="Água Eletrólise"
+            className="rounded-lg"
+          />
         </section>
 
         <section>
@@ -110,7 +114,11 @@ function Benefit() {
 
         <div className="flex items-center gap-16">
           <section>
-            <img src={Image_benefit} alt="Água Eletrólise" />
+            <img
+              src={Image_benefit}
+              alt="Água Eletrólise"
+              className="rounded-lg"
+            />
           </section>
 
           <section className="flex flex-col gap-6">

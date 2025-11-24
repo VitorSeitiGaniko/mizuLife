@@ -40,7 +40,11 @@ function Hydrogen() {
         </section>
 
         <section>
-          <img src={Image_Eletrolyze} alt="Água Eletrólise" />
+          <img
+            src={Image_Eletrolyze}
+            alt="Água Eletrólise"
+            className="rounded-lg"
+          />
         </section>
 
         <section>
@@ -159,7 +163,11 @@ function Hydrogen() {
           </section>
 
           <section>
-            <img src={Image_Eletrolyze} alt="Água Eletrólise" />
+            <img
+              src={Image_Eletrolyze}
+              alt="Água Eletrólise"
+              className="rounded-lg max-w-[130%]"
+            />
           </section>
         </div>
       </div>

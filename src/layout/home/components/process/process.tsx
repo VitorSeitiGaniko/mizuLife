@@ -13,7 +13,11 @@ function Process() {
         </section>
 
         <section>
-          <img src={Image_filter} alt="Água Eletróolse" />
+          <img
+            src={Image_filter}
+            alt="Água Eletróolse"
+            className="rounded-lg"
+          />
         </section>
 
         <section>
@@ -70,9 +74,13 @@ function Process() {
           </p>
         </div>
 
-        <div className="flex items-center gap-16">
+        <div className="flex items-center gap-22">
           <section>
-            <img src={Image_filter} alt="Água Eletrólise" />
+            <img
+              src={Image_filter}
+              alt="Água Eletrólise"
+              className="rounded-lg max-w-[118%]"
+            />
           </section>
 
           <section className="flex flex-col gap-6">
